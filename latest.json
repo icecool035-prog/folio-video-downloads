@@ -1,5 +1,5 @@
 {
-  "version": "1.14.1",
-  "url": "Folio-Video-Update-1.14.1.folioupdate",
-  "notes": "Settings → Updates is simpler, with no address to fill in, and update problems are explained in plain words."
+  "version": "1.14.3",
+  "url": "Folio-Video-Update-1.14.3.folioupdate",
+  "notes": "The update log shows when each version came out and when this PC was updated. Search the updates. Fixed: the top bar and side tabs in smaller windows."
 }
