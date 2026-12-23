@@ -1,0 +1,5 @@
+{
+  "version": "1.14.0",
+  "url": "Folio-Video-Update-1.14.0.folioupdate",
+  "notes": "Updates are locked. New: export progress on the taskbar. Fixed: Windows could go to sleep during a long export."
+}
