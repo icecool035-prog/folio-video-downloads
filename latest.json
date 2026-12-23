@@ -1,5 +1,5 @@
 {
-  "version": "1.15.0",
-  "url": "Folio-Video-Update-1.15.0.folioupdate",
-  "notes": "Warnings when you add the same video or audio file twice, and your saved sounds in the order you want."
+  "version": "1.15.1",
+  "url": "Folio-Video-Update-1.15.1.folioupdate",
+  "notes": "Fixed: colors of some WebM videos in exports, and tools that could change locked clips. New: jump from a file to where it's used on the timeline."
 }
