@@ -1,5 +1,5 @@
 {
-  "version": "1.15.1",
-  "url": "Folio-Video-Update-1.15.1.folioupdate",
-  "notes": "Fixed: colors of some WebM videos in exports, and tools that could change locked clips. New: jump from a file to where it's used on the timeline."
+  "version": "1.16.0",
+  "url": "Folio-Video-Update-1.16.0.folioupdate",
+  "notes": "New: folders, categories and views for sound effects and music, and dropped folders and zips keep their folders. Fixed: one question for a batch of repeated sounds, and a clear message when space runs out."
 }
