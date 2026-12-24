@@ -1,5 +1,5 @@
 {
-  "version": "1.17.0",
-  "url": "Folio-Video-Update-1.17.0.folioupdate",
-  "notes": "New: an Assets tab that stays with you from video to video, exporting straight into it, favorite sounds, a selection box for sounds, and sound effects and music in one place. Fixed: a sound dropped on a line with clips was added twice."
+  "version": "1.17.1",
+  "url": "Folio-Video-Update-1.17.1.folioupdate",
+  "notes": "Bug fixes: titles in saved edits no longer end up behind the video, all side tabs fit in a small window, Esc closes pop-ups, and more. New: save a folder of assets as a zip."
 }
