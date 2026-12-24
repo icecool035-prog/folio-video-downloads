@@ -1,5 +1,5 @@
 {
-  "version": "1.17.1",
-  "url": "Folio-Video-Update-1.17.1.folioupdate",
-  "notes": "Bug fixes: titles in saved edits no longer end up behind the video, all side tabs fit in a small window, Esc closes pop-ups, and more. New: save a folder of assets as a zip."
+  "version": "1.18.0",
+  "url": "Folio-Video-Update-1.18.0.folioupdate",
+  "notes": "New: keyframe which layer a clip is on, so a title can go behind the video and come back, with an optional soft fade. Fixed: keyframes outside a trimmed clip covered the buttons in the Keyframes tab."
 }
