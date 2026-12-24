@@ -1,5 +1,5 @@
 {
-  "version": "1.16.0",
-  "url": "Folio-Video-Update-1.16.0.folioupdate",
-  "notes": "New: folders, categories and views for sound effects and music, and dropped folders and zips keep their folders. Fixed: one question for a batch of repeated sounds, and a clear message when space runs out."
+  "version": "1.17.0",
+  "url": "Folio-Video-Update-1.17.0.folioupdate",
+  "notes": "New: an Assets tab that stays with you from video to video, exporting straight into it, favorite sounds, a selection box for sounds, and sound effects and music in one place. Fixed: a sound dropped on a line with clips was added twice."
 }
