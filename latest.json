@@ -1,5 +1,5 @@
 {
-  "version": "1.18.1",
-  "url": "Folio-Video-Update-1.18.1.folioupdate",
-  "notes": "Bug fixes for keyframes and layer changes. New: copy and paste keyframes with Ctrl+C and Ctrl+V."
+  "version": "1.18.2",
+  "url": "Folio-Video-Update-1.18.2.folioupdate",
+  "notes": "Bug fixes for keyframes and for clips copied between projects. New: cut keyframes with Ctrl+X."
 }
