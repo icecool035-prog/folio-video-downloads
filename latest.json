@@ -1,5 +1,5 @@
 {
-  "version": "1.18.0",
-  "url": "Folio-Video-Update-1.18.0.folioupdate",
-  "notes": "New: keyframe which layer a clip is on, so a title can go behind the video and come back, with an optional soft fade. Fixed: keyframes outside a trimmed clip covered the buttons in the Keyframes tab."
+  "version": "1.18.1",
+  "url": "Folio-Video-Update-1.18.1.folioupdate",
+  "notes": "Bug fixes for keyframes and layer changes. New: copy and paste keyframes with Ctrl+C and Ctrl+V."
 }
